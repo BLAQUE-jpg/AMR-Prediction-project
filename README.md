@@ -86,5 +86,5 @@ The notebook downloads the data from the EBI AMR Portal on first run (an interne
 
 ## Data source and acknowledgements
 
-Data from the EBI AMR Portal (https://www.ebi.ac.uk/amr). Phenotype data were curated by the CABBAGE project (Imperial College London) and harmonised by EMBL-EBI; genotype annotation used mettannotator and AMRFinderPlus. [Add the portal's recommended citation and licence terms from its About/Terms pages, and cite the AMRFinderPlus publication.]
+Data from the EBI AMR Portal (https://www.ebi.ac.uk/amr).
 
