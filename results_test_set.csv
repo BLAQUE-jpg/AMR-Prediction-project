@@ -1,0 +1,9 @@
+,,balanced_acc,MCC,very_major_rate,major_rate
+meropenem,rule baseline,0.92 [0.89-0.94],0.80 [0.75-0.85],0.10 [0.05-0.15],0.07 [0.05-0.09]
+meropenem,logistic regression,0.92 [0.89-0.94],0.86 [0.81-0.90],0.14 [0.09-0.20],0.02 [0.01-0.04]
+meropenem,random forest,0.90 [0.87-0.93],0.84 [0.78-0.88],0.17 [0.12-0.23],0.02 [0.01-0.04]
+ciprofloxacin,rule baseline,0.91 [0.89-0.93],0.83 [0.79-0.87],0.03 [0.01-0.04],0.16 [0.12-0.20]
+ciprofloxacin,logistic regression,0.89 [0.86-0.91],0.77 [0.72-0.82],0.13 [0.09-0.16],0.10 [0.07-0.13]
+ciprofloxacin,random forest,0.89 [0.86-0.91],0.77 [0.72-0.82],0.10 [0.07-0.13],0.13 [0.10-0.17]
+meropenem,expert rule: carbapenemases only,0.93 [0.91-0.96],0.87 [0.83-0.92],0.11 [0.06-0.16],0.02 [0.01-0.04]
+ciprofloxacin,expert rule: target mutations + qnr,0.91 [0.89-0.93],0.83 [0.79-0.87],0.03 [0.01-0.04],0.16 [0.12-0.20]
